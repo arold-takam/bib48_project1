@@ -1,0 +1,15 @@
+package myEnum;
+
+public enum Operation {
+	CREATE,
+	UPDATE,
+	DELETE,
+	RETURN,
+	
+	BORROW,
+	UPDATE_BORROW,
+	DELETE_BORROW,
+	
+	RETURN_BOOK,
+	UPDATE_RETURN
+}
